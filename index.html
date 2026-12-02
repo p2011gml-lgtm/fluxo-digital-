@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05080f">
+  <meta name="description" content="Fluxo Digital — sites profissionais, design e soluções digitais para fortalecer seu negócio.">
+  <title>Fluxo Digital | Sua empresa mais forte no mundo digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="page-led"></div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-ring"><img src="logo-redonda.png" alt="Fluxo Digital"></div>
+    <div class="loader-brand">FLUXO <span>DIGITAL</span></div>
+    <p id="loader-label">PREPARANDO SUA EXPERIÊNCIA</p>
+    <div class="loader-track"><span id="loader-progress"></span></div>
+    <strong id="loader-percent">0%</strong>
+  </div>
+
+  <header class="site-header">
+    <a class="brand-mini" href="#inicio" aria-label="Fluxo Digital - início">
+      <img src="logo-redonda.png" alt="">
+      <span>FLUXO <b>DIGITAL</b></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#inicio">Início</a><a href="#modelos">Modelos</a><a href="#como-funciona">Como funciona</a><a href="#orcamento">Orçamento</a>
+      <a class="nav-cta" href="#orcamento">Criar meu site <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> DESENVOLVIMENTO DIGITAL • DESIGN • INOVAÇÃO</div>
+        <h1>Sua empresa mais forte <span>no mundo digital.</span></h1>
+        <p class="hero-lead">Transformamos sua ideia em uma presença digital profissional. Escolha o estilo do seu site e monte um projeto com a identidade do seu negócio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modelos">Explorar modelos <span>→</span></a>
+          <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+        </div>
+        <div class="hero-proof"><span class="proof-line"></span><span>TECNOLOGIA QUE IMPULSIONA NEGÓCIOS</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-logo-frame"><img src="logo-capa.jpg" alt="Logo Fluxo Digital"></div>
+        <div class="floating-chip chip-top"><span class="chip-icon">✦</span> DESIGN PROFISSIONAL</div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">⌘</span> SOLUÇÕES PERSONALIZADAS</div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="scroll-cue"><span></span> ROLE PARA EXPLORAR</div>
+    </section>
+
+    <section class="ticker" aria-label="Serviços Fluxo Digital"><div class="ticker-track">
+      <span>DESENVOLVIMENTO DE SITES</span><b>✦</b><span>DESIGN PROFISSIONAL</span><b>✦</b><span>CATÁLOGOS DIGITAIS</span><b>✦</b><span>SOLUÇÕES PERSONALIZADAS</span><b>✦</b>
+      <span>DESENVOLVIMENTO DE SITES</span><b>✦</b><span>DESIGN PROFISSIONAL</span><b>✦</b><span>CATÁLOGOS DIGITAIS</span><b>✦</b><span>SOLUÇÕES PERSONALIZADAS</span><b>✦</b>
+    </div></section>
+
+    <section class="section models-section" id="modelos">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="pulse-dot"></span> VITRINE DE POSSIBILIDADES</div><h2>Encontre o <span>estilo ideal</span><br>para seu negócio.</h2></div>
+        <p>Explore inspirações por segmento. Cada projeto pode ser adaptado às cores, informações e necessidades da sua empresa.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="model-search" type="search" placeholder="Buscar modelo ou segmento..." aria-label="Buscar modelos"></label>
+        <div class="filter-row" id="category-filters">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Alimentação">Alimentação</button>
+          <button class="filter" data-category="Beleza">Beleza</button>
+          <button class="filter" data-category="Comércio">Comércio</button>
+          <button class="filter" data-category="Serviços">Serviços</button>
+        </div>
+      </div>
+      <div class="models-grid" id="models-grid"></div>
+      <div class="catalog-note"><img src="logo-redonda.png" alt=""><span>Não encontrou seu segmento? <b>Podemos criar um modelo exclusivo</b> para sua ideia.</span><a href="#orcamento">Personalizar projeto ↗</a></div>
+    </section>
+
+    <section class="section process-section" id="como-funciona">
+      <div class="section-heading centered">
+        <div class="eyebrow"><span class="pulse-dot"></span> SIMPLES E TRANSPARENTE</div>
+        <h2>Do primeiro clique <span>ao seu novo site.</span></h2>
+        <p>Você escolhe a direção. A Fluxo Digital transforma suas escolhas em um projeto organizado.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><div class="step-number">01</div><div class="step-symbol">⌕</div><h3>Escolha o modelo</h3><p>Selecione o segmento e o estilo visual que mais combina com sua empresa.</p></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-symbol">⚙</div><h3>Monte seu projeto</h3><p>Defina catálogo, quantidade aproximada de produtos, cores e recursos desejados.</p></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-symbol">◇</div><h3>Receba seu orçamento</h3><p>Enviamos um resumo do pedido e alinhamos os detalhes antes de iniciar.</p></article>
+        <article class="step-card"><div class="step-number">04</div><div class="step-symbol">↗</div><h3>Começamos a criação</h3><p>Com a aprovação, o pagamento inicial de 30% dá início ao desenvolvimento.</p></article>
+      </div>
+      <div class="payment-strip"><div class="payment-icon">30%</div><div><b>Entrada para iniciar o projeto</b><p>O sinal de 30% é calculado sobre o orçamento combinado. O restante é alinhado antes da entrega.</p></div><span class="payment-tag">PROCESSO CLARO</span></div>
+    </section>
+
+    <section class="section builder-section" id="orcamento">
+      <div class="builder-intro">
+        <div class="eyebrow"><span class="pulse-dot"></span> CONFIGURADOR FLUXO DIGITAL</div>
+        <h2>Seu próximo site começa <span>aqui.</span></h2>
+        <p>Responda às etapas para montar uma solicitação. A estimativa muda conforme o tamanho e os recursos do projeto.</p>
+        <div class="builder-side-logo"><img src="logo-redonda.png" alt="Fluxo Digital"><span>SEU NEGÓCIO.<br><b>NOVAS POSSIBILIDADES.</b></span></div>
+      </div>
+      <form class="builder-panel" id="builder-form">
+        <div class="builder-top"><span>CONFIGURE SEU PROJETO</span><span id="step-indicator">ETAPA 01 / 04</span></div>
+        <div class="form-step active" data-step="1">
+          <div class="step-heading"><span>01</span><div><h3>Qual é o tipo de site?</h3><p>Escolha a categoria principal do seu negócio.</p></div></div>
+          <div class="choice-grid" id="type-choices">
+            <label class="choice-card"><input type="radio" name="siteType" value="Loja / Comércio" checked><span class="choice-icon">▦</span><b>Loja / Comércio</b><small>Produtos e catálogo</small></label>
+            <label class="choice-card"><input type="radio" name="siteType" value="Restaurante / Lanchonete"><span class="choice-icon">♨</span><b>Restaurante</b><small>Cardápio e pedidos</small></label>
+            <label class="choice-card"><input type="radio" name="siteType" value="Barbearia / Beleza"><span class="choice-icon">✂</span><b>Barbearia / Beleza</b><small>Serviços e contato</small></label>
+            <label class="choice-card"><input type="radio" name="siteType" value="Serviços profissionais"><span class="choice-icon">⌘</span><b>Serviços</b><small>Apresentação profissional</small></label>
+            <label class="choice-card"><input type="radio" name="siteType" value="Sorveteria / Açaí"><span class="choice-icon">❄</span><b>Sorveteria / Açaí</b><small>Sabores e destaques</small></label>
+            <label class="choice-card"><input type="radio" name="siteType" value="Outro segmento"><span class="choice-icon">＋</span><b>Outro segmento</b><small>Projeto personalizado</small></label>
+          </div>
+          <div class="step-actions"><span></span><button type="button" class="btn btn-primary next-step">Continuar →</button></div>
+        </div>
+        <div class="form-step" data-step="2">
+          <div class="step-heading"><span>02</span><div><h3>O que seu site precisa?</h3><p>Marque os recursos que deseja incluir.</p></div></div>
+          <div class="field-block"><label class="field-title">Deseja catálogo de produtos ou serviços?</label><div class="segmented"><label><input type="radio" name="catalog" value="Sim" checked><span>Sim</span></label><label><input type="radio" name="catalog" value="Não"><span>Não</span></label></div></div>
+          <div class="field-block" id="quantity-field"><label class="field-title" for="quantity">Quantidade aproximada de itens</label><select id="quantity" name="quantity"><option>0 a 10</option><option>10 a 30</option><option>30 a 60</option><option>60 a 100</option><option>Mais de 100</option></select></div>
+          <div class="field-block"><label class="field-title">Recursos adicionais</label><div class="check-grid">
+            <label><input type="checkbox" name="features" value="Botão de WhatsApp"> <span>Botão de WhatsApp</span></label>
+            <label><input type="checkbox" name="features" value="Galeria de fotos"> <span>Galeria de fotos</span></label>
+            <label><input type="checkbox" name="features" value="Formulário de contato"> <span>Formulário de contato</span></label>
+            <label><input type="checkbox" name="features" value="Agendamento"> <span>Agendamento</span></label>
+            <label><input type="checkbox" name="features" value="Carrinho / sacola"> <span>Carrinho / sacola</span></label>
+            <label><input type="checkbox" name="features" value="Várias páginas"> <span>Várias páginas</span></label>
+          </div></div>
+          <div class="step-actions"><button type="button" class="btn btn-ghost prev-step">← Voltar</button><button type="button" class="btn btn-primary next-step">Continuar →</button></div>
+        </div>
+        <div class="form-step" data-step="3">
+          <div class="step-heading"><span>03</span><div><h3>Qual identidade visual prefere?</h3><p>Escolha uma direção de cores. Podemos ajustar os tons depois.</p></div></div>
+          <div class="palette-grid">
+            <label class="palette-choice"><input type="radio" name="palette" value="Azul tecnológico" checked><span class="palette-swatch blue"></span><b>Azul tecnológico</b></label>
+            <label class="palette-choice"><input type="radio" name="palette" value="Preto e dourado"><span class="palette-swatch gold"></span><b>Preto e dourado</b></label>
+            <label class="palette-choice"><input type="radio" name="palette" value="Claro e minimalista"><span class="palette-swatch light"></span><b>Claro e minimalista</b></label>
+            <label class="palette-choice"><input type="radio" name="palette" value="Verde moderno"><span class="palette-swatch green"></span><b>Verde moderno</b></label>
+            <label class="palette-choice"><input type="radio" name="palette" value="Personalizada"><span class="palette-swatch custom"></span><b>Personalizada</b></label>
+          </div>
+          <div class="field-block"><label class="field-title" for="notes">Alguma ideia ou detalhe importante? (opcional)</label><textarea id="notes" name="notes" rows="3" placeholder="Ex.: quero um visual elegante, fotos grandes, mapa da loja..."></textarea></div>
+          <div class="step-actions"><button type="button" class="btn btn-ghost prev-step">← Voltar</button><button type="button" class="btn btn-primary next-step">Ver estimativa →</button></div>
+        </div>
+        <div class="form-step" data-step="4">
+          <div class="step-heading"><span>04</span><div><h3>Resumo do seu projeto</h3><p>Confira a estimativa inicial e envie sua solicitação.</p></div></div>
+          <div class="estimate-card"><div><span class="estimate-label">PORTE ESTIMADO</span><strong id="estimate-size">Pequeno</strong></div><div class="estimate-price"><span class="estimate-label">FAIXA ESTIMADA</span><strong id="estimate-price">R$ 400 – R$ 500</strong></div></div>
+          <div class="deposit-row"><span>Entrada estimada de 30%</span><b id="estimate-deposit">R$ 120 – R$ 150</b></div>
+          <p class="estimate-disclaimer">Esta é uma estimativa inicial, não um orçamento fechado. O valor final depende da análise do conteúdo, funcionalidades e escopo combinado.</p>
+          <div class="summary-list" id="summary-list"></div>
+          <div class="field-block contact-fields"><label class="field-title" for="customer-name">Como podemos chamar você?</label><input id="customer-name" type="text" placeholder="Seu nome" required><label class="field-title" for="business-name">Nome da empresa (opcional)</label><input id="business-name" type="text" placeholder="Nome do negócio"></div>
+          <div class="step-actions"><button type="button" class="btn btn-ghost prev-step">← Editar</button><button type="submit" class="btn btn-primary order-button">Fazer pedido pelo WhatsApp ↗</button></div>
+        </div>
+        <div class="form-error" id="form-error" role="alert"></div>
+      </form>
+    </section>
+
+    <section class="final-cta section">
+      <img src="logo-horizontal.jpg" alt="Fluxo Digital — sua empresa mais forte no mundo digital">
+      <div><span class="eyebrow">CONECTANDO SEU NEGÓCIO AO FUTURO</span><h2>Uma presença digital à altura da sua marca.</h2></div>
+      <a class="btn btn-primary" href="#orcamento">Vamos começar ↗</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand"><img src="logo-redonda.png" alt=""><span>FLUXO <b>DIGITAL</b></span></div><p>Desenvolvimento de sites • Design profissional • Soluções personalizadas</p><span class="copyright">© <span id="year"></span> Fluxo Digital. Todos os direitos reservados.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
