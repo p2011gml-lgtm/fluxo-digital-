@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04060d">
+<meta name="description" content="Fluxo Digital: sites profissionais para o seu negócio. Escolha o modelo, monte seu pedido e fale direto no WhatsApp.">
+<title>Fluxo Digital | Sites para o seu negócio</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite">
+  <div class="ring big"><img src="logo.png" alt="Fluxo Digital"></div>
+  <div class="bar"><i id="fill"></i></div>
+  <b id="pct">0%</b>
+</div>
+<div class="led" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#inicio"><span class="ring sm"><img src="logo.png" alt=""></span><b>FLUXO DIGITAL</b></a>
+  <nav><a href="#como">Como funciona</a><a href="#modelos">Modelos</a><a href="#config">Pedido</a></nav>
+</header>
+
+<main>
+  <section id="inicio" class="hero reveal">
+    <img class="capa" src="capa.jpg" alt="Fluxo Digital: sua empresa mais forte no mundo digital">
+    <h1>Seu site pronto, <span>do seu jeito</span></h1>
+    <p>Escolha o modelo, monte seu pedido e veja o valor na hora. Sem enrolação.</p>
+    <a class="btn" href="#modelos">Escolher meu site</a>
+  </section>
+
+  <section id="como" class="reveal">
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div><em>01</em><h3>Escolha o tipo</h3><p>Selecione o modelo que combina com o seu negócio.</p></div>
+      <div><em>02</em><h3>Monte o pedido</h3><p>Catálogo, extras e cor preferida. O valor aparece na calculadora.</p></div>
+      <div><em>03</em><h3>Pague 30% de entrada</h3><p>Com a entrada paga, o seu site começa a ser feito.</p></div>
+      <div><em>04</em><h3>Receba e publique</h3><p>Você aprova e o resto é pago na entrega.</p></div>
+    </div>
+  </section>
+
+  <section id="modelos" class="reveal">
+    <h2>Modelos de sites</h2>
+    <p class="sub">Pesquise o seu tipo de negócio. Não achou? É só digitar que a gente faz sob medida.</p>
+    <div class="search"><input id="q" type="search" placeholder="Pesquisar: sorveteria, barbearia, clínica..." aria-label="Pesquisar modelos" autocomplete="off"></div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="config" class="reveal">
+    <h2>Monte seu pedido</h2>
+    <p class="sub" id="escolhido">Escolha um modelo acima para continuar.</p>
+    <div id="form" hidden>
+      <label class="f">Nome do negócio <input id="nome" type="text" placeholder="Ex: Sorveteria Gelato" maxlength="60"></label>
+      <h3>Terá catálogo de produtos?</h3>
+      <div class="chips" id="cat"></div>
+      <div id="qtdBox">
+        <h3>Quantos produtos, mais ou menos?</h3>
+        <div class="chips" id="qtd"></div>
+      </div>
+      <h3>Extras do site</h3>
+      <div class="chips" id="ext"></div>
+      <h3>Cor preferida</h3>
+      <div class="pal" id="pal"></div>
+      <label class="f">Observações (opcional) <textarea id="obs" rows="3" placeholder="Estilo, referências, textos..."></textarea></label>
+      <div class="calc" id="calc"></div>
+      <button class="btn big" id="pedir" type="button">Fazer pedido no WhatsApp</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="ring sm"><img src="logo.png" alt=""></span>
+  <p>Fluxo Digital · Conectando seu negócio ao futuro</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
