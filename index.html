@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+  <meta name="description" content="Fluxo Digital — criação de sites, design, edição de vídeo e cursos online.">
+  <title>Fluxo Digital | Conectando seu negócio ao futuro</title>
+  <link rel="icon" type="image/png" href="logo-redonda.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="page-loader" id="pageLoader" aria-label="Carregando Fluxo Digital">
+    <div class="loader-orbit"><img src="logo-redonda.png" alt="Fluxo Digital"></div>
+    <div class="loader-brand">FLUXO <span>DIGITAL</span></div>
+    <p id="loaderLabel">Preparando sua experiência...</p>
+    <div class="loader-track"><span id="loaderProgress"></span></div>
+    <strong id="loaderPercent">0%</strong>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Fluxo Digital - início">
+      <img src="logo-redonda.png" alt="Logo Fluxo Digital">
+      <span>FLUXO <b>DIGITAL</b><small>CONECTANDO AO FUTURO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <a class="header-contact" href="https://wa.me/5574999373023" target="_blank" rel="noopener"> <span>◉</span> Fale conosco</a>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><i></i> TECNOLOGIA • CRIATIVIDADE • RESULTADOS</div>
+        <h1>Transforme sua ideia<br>em <span>realidade digital.</span></h1>
+        <p class="hero-lead">Sites profissionais, design, vídeos e conhecimento para levar seus projetos a um novo nível.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#servicos">Explore nossos serviços <b>↗</b></a>
+          <a class="btn btn-ghost" href="#processo">Descubra como funciona</a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span>Soluções personalizadas para pessoas e negócios que querem evoluir.</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-glow"></div>
+        <div class="visual-frame laptop">
+          <div class="device-top"><span></span><span></span><span></span><small>fluxodigital.com</small></div>
+          <div class="screen-content">
+            <img src="logo-horizontal.jpg" alt="Identidade visual Fluxo Digital">
+            <div class="screen-caption"><b>SEU PRÓXIMO PROJETO COMEÇA AQUI.</b><span>Presença digital com personalidade.</span></div>
+          </div>
+        </div>
+        <div class="visual-frame phone">
+          <div class="phone-notch"></div><img src="logo-redonda.png" alt="Fluxo Digital">
+          <span>IDEIAS EM MOVIMENTO</span><i></i>
+        </div>
+        <div class="floating-tag tag-one">✦ Design estratégico</div>
+        <div class="floating-tag tag-two">⌁ 100% responsivo</div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="metrics section-shell reveal">
+      <div><strong>01</strong><span>Ideia</span></div><i></i><div><strong>02</strong><span>Criação</span></div><i></i><div><strong>03</strong><span>Evolução</span></div><i></i><div><strong>∞</strong><span>Possibilidades</span></div>
+    </section>
+
+    <section class="section section-shell" id="servicos">
+      <div class="section-heading reveal"><span class="eyebrow">O QUE FAZEMOS</span><h2>Soluções para sua <span>próxima fase.</span></h2><p>Escolha o que você precisa. A gente transforma sua ideia em uma experiência bem construída.</p></div>
+      <div class="service-grid" id="serviceGrid">
+        <article class="service-card service-featured reveal">
+          <div class="service-icon">⌘</div><span class="card-kicker">PRESENÇA DIGITAL</span>
+          <h3>Criação de sites</h3><p>Sites modernos, responsivos e personalizados para apresentar seu negócio e facilitar o contato com seus clientes.</p>
+          <div class="service-price">A partir de <strong>R$ 499,90</strong></div>
+          <a href="#orcamento" class="text-link" data-service="Criação de sites">Montar meu projeto <b>↗</b></a>
+          <div class="card-art site-art"><div class="mini-browser"><div></div><b>SUA MARCA<br>EM DESTAQUE</b><span></span><span></span></div></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">▶</div><span class="card-kicker">CONTEÚDO VISUAL</span>
+          <h3>Design e edição de vídeo</h3><p>Artes, identidade visual e vídeos para comunicar melhor, fortalecer sua marca e chamar atenção.</p>
+          <div class="service-price">A partir de <strong>R$ 149,90</strong></div>
+          <a href="#orcamento" class="text-link" data-service="Design e edição de vídeo">Quero criar <b>↗</b></a>
+          <div class="card-art video-art"><div class="timeline"><i></i><i></i><i></i><i></i><i></i></div><b>PLAY</b></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">◇</div><span class="card-kicker">APRENDIZADO ONLINE</span>
+          <h3>Cursos online</h3><p>Aprenda habilidades novas com conteúdos de diferentes áreas, no seu ritmo e de onde estiver.</p>
+          <div class="service-price">A partir de <strong>R$ 39,90</strong></div>
+          <a href="#cursos" class="text-link">Explorar cursos <b>↗</b></a>
+          <div class="card-art course-art"><div class="course-screen"><span>FLUXO ACADEMY</span><b>APRENDA.<br>PRATIQUE.<br>EVOLUA.</b><i>▶</i></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="process-section" id="processo">
+      <div class="section section-shell">
+        <div class="section-heading reveal"><span class="eyebrow">SIMPLES E TRANSPARENTE</span><h2>Como <span>funciona?</span></h2><p>Do primeiro contato até a entrega, você acompanha cada etapa.</p></div>
+        <div class="process-grid">
+          <article class="process-step reveal"><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Escolha</h3><p>Conte o que você precisa e selecione o serviço ideal.</p></article>
+          <article class="process-step reveal"><div class="step-number">02</div><div class="step-icon">▤</div><h3>Alinhamento</h3><p>Definimos detalhes, prazo e orçamento do projeto.</p></article>
+          <article class="process-step reveal"><div class="step-number">03</div><div class="step-icon">⚙</div><h3>Criação</h3><p>Começamos após a aprovação e a entrada combinada.</p></article>
+          <article class="process-step reveal"><div class="step-number">04</div><div class="step-icon">✓</div><h3>Entrega</h3><p>Você recebe o projeto pronto e orientações para usar.</p></article>
+        </div>
+        <p class="payment-note"><span>✦</span> Para projetos de site, a condição demonstrativa é 30% de entrada para iniciar. O restante é combinado conforme o projeto.</p>
+      </div>
+    </section>
+
+    <section class="section section-shell courses-section" id="cursos">
+      <div class="section-heading reveal"><span class="eyebrow">FLUXO ACADEMY</span><h2>Conhecimento sem <span>limites.</span></h2><p>Uma biblioteca de temas para você descobrir novas habilidades e possibilidades.</p></div>
+      <div class="course-toolbar reveal"><div class="search-box"><span>⌕</span><input id="courseSearch" type="search" placeholder="Buscar um curso..." aria-label="Buscar cursos"></div><div class="filter-list" id="courseFilters"><button class="filter-chip selected" data-filter="Todos">Todos</button><button class="filter-chip" data-filter="Tecnologia">Tecnologia</button><button class="filter-chip" data-filter="Desenvolvimento pessoal">Desenvolvimento pessoal</button><button class="filter-chip" data-filter="Negócios">Negócios</button><button class="filter-chip" data-filter="Bem-estar">Bem-estar</button></div></div>
+      <div class="course-grid" id="courseGrid"></div>
+      <div class="catalog-footer"><span>Novos temas podem ser adicionados ao catálogo continuamente.</span><a href="https://wa.me/5574999373023?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20cursos%20da%20Fluxo%20Digital." target="_blank" rel="noopener" class="btn btn-ghost">Quero sugerir um curso ↗</a></div>
+    </section>
+
+    <section class="quote-section" id="orcamento">
+      <div class="section section-shell quote-layout">
+        <div class="quote-copy reveal"><span class="eyebrow">VAMOS TIRAR DO PAPEL?</span><h2>Seu projeto merece<br><span>um plano próprio.</span></h2><p>Monte uma ideia inicial e receba uma estimativa demonstrativa. O valor final é confirmado depois de entendermos todos os detalhes.</p><div class="quote-bullet">✓ Sem compromisso para solicitar uma avaliação</div><div class="quote-bullet">✓ Atendimento direto pelo WhatsApp</div></div>
+        <form class="quote-card reveal" id="quoteForm">
+          <div class="form-top"><span>SIMULADOR DE PROJETO</span><b>01 / 03</b></div>
+          <label for="projectType">Qual serviço você procura?</label>
+          <select id="projectType"><option value="site">Criação de site</option><option value="design">Design e edição de vídeo</option><option value="custom">Outro projeto personalizado</option></select>
+          <div id="siteOptions">
+            <label for="siteKind">Tipo de site</label><select id="siteKind"><option>Site institucional</option><option>Loja virtual / catálogo</option><option>Landing page</option><option>Portfólio profissional</option><option>Cardápio digital</option><option>Agendamento online</option></select>
+            <div class="form-row"><div><label for="pages">Quantidade de páginas</label><select id="pages"><option value="1">1 página</option><option value="3" selected>2 a 3 páginas</option><option value="5">4 a 5 páginas</option><option value="7">6 ou mais páginas</option></select></div><div><label for="catalog">Catálogo de produtos?</label><select id="catalog"><option value="0">Não</option><option value="1">Sim</option></select></div></div>
+            <div id="catalogCountWrap" class="hidden"><label for="catalogCount">Tamanho aproximado do catálogo</label><select id="catalogCount"><option value="10">Até 10 produtos</option><option value="30">10 a 30 produtos</option><option value="60">30 a 60 produtos</option><option value="100">Mais de 60 produtos</option></select></div>
+          </div>
+          <label for="details">Conte um pouco sobre sua ideia (opcional)</label><textarea id="details" rows="3" placeholder="Ex.: quero um site para minha barbearia..."></textarea>
+          <div class="estimate"><span>Estimativa demonstrativa</span><strong id="estimatePrice">R$ 499,90 – R$ 699,90</strong><small id="estimateNote">Valor ilustrativo, sujeito à avaliação do projeto.</small></div>
+          <button class="btn btn-primary btn-full" type="submit">Solicitar pelo WhatsApp <b>↗</b></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="about-section section section-shell" id="sobre">
+      <div class="about-logo reveal"><img src="logo-redonda.png" alt="Símbolo Fluxo Digital"></div>
+      <div class="about-copy reveal"><span class="eyebrow">SOBRE A FLUXO DIGITAL</span><h2>Conectando seu negócio <span>ao futuro.</span></h2><p>A Fluxo Digital reúne criatividade e tecnologia para transformar ideias em soluções digitais. Nosso objetivo é ajudar pessoas e negócios a se apresentarem melhor, criarem conteúdo e aprenderem coisas novas.</p><a class="text-link" href="https://wa.me/5574999373023" target="_blank" rel="noopener">Vamos conversar? ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main section-shell"><a class="footer-brand" href="#inicio"><img src="logo-redonda.png" alt=""><span>FLUXO <b>DIGITAL</b><small>CONECTANDO SEU NEGÓCIO AO FUTURO</small></span></a><div class="footer-cta"><h2>Pronto para dar o próximo passo?</h2><p>Entre em contato e transforme sua ideia em realidade.</p></div><a class="btn btn-whatsapp" href="https://wa.me/5574999373023" target="_blank" rel="noopener">◉ Fale pelo WhatsApp ↗</a></div>
+    <div class="footer-bottom section-shell"><span>© <span id="year"></span> Fluxo Digital. Todos os direitos reservados.</span><span>Inovação · Criatividade · Possibilidades</span><a href="#inicio">Voltar ao topo ↑</a></div>
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/5574999373023" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">◉</a>
+  <script src="script.js"></script>
+</body>
+</html>
