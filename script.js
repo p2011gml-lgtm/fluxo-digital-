@@ -153,3 +153,20 @@ const observer = new IntersectionObserver(entries => {
   });
 },{threshold:.12});
 document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+
+// Faz os botões de serviço configurarem o simulador
+document.querySelectorAll("[data-service]").forEach(botao => {
+  botao.addEventListener("click", () => {
+    const servico = botao.dataset.service.toLowerCase();
+
+    projectType.value =
+      servico.includes("design") || servico.includes("vídeo")
+        ? "design"
+        : "site";
+
+    calculateEstimate();
+
+    document.getElementById("orcamento")
+      .scrollIntoView({ behavior: "smooth" });
+  });
+});
